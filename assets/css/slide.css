@@ -1,0 +1,131 @@
+@charset "utf-8";
+
+/* メインイメージ設定 */
+#mainimg {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #000;
+  overflow: hidden;
+  position: relative;
+  margin-top: 60px;
+}
+
+/* PC/タブレットではヒーローの縦方向を抑えて過拡大を防ぐ */
+@media screen and (min-width: 601px) {
+  #mainimg {
+    height: clamp(420px, 62vh, 760px);
+  }
+
+  #mainimg .bg-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  #mainimg .title-overlay {
+    width: min(95%, 1350px);
+    max-height: 80%;
+  }
+}
+
+#mainimg img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* 背景画像 */
+#mainimg .bg-image {
+  position: relative;
+  z-index: 1;
+}
+
+/* スマホでは本文も早く見える高さに抑える */
+@media screen and (max-width: 600px) {
+  #mainimg {
+    width: 100%;
+    height: clamp(240px, 48svh, 400px);
+    max-height: none;
+  }
+  
+  #mainimg .bg-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+}
+
+/* タイトルオーバーレイ */
+#mainimg .title-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(98%, 1350px);
+  height: auto;
+  max-width: 98%;
+  max-height: 80%;
+  object-fit: contain;
+  z-index: 2;
+}
+
+/* 以下はスライドショー用の古いスタイル（現在未使用） */
+#mainimg div div {
+  width: 45vw;
+}
+
+.slide {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  right: 0px;
+  top: 0px;
+  display: flex;
+  align-items: center;
+  padding: 0 5vw;
+  justify-content: center;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 1s;
+}
+
+.slide1 {
+  background: url('../images/Background.png') no-repeat center/cover;
+}
+
+.slide2 {
+  background: url('../images/Background.png') no-repeat center/cover;
+}
+
+.slide3 {
+  background: url('../images/Background.png') no-repeat center/cover;
+}
+
+#mainimg h1 {
+  margin: 0;
+  padding: 0;
+  font-size: 6vw;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+#mainimg p {
+  font-size: 1.4vw;
+  padding-left: 0.5rem;
+}
+
+.slide {
+  pointer-events: none;
+}
+
+.slide.active {
+  pointer-events: auto;
+}

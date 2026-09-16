@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//frontier-dlr//Symposium Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:third-2027@frontier-dlr.rik-yosh.github.io
+DTSTAMP:20260911T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270317
+SUMMARY:第3回 データサイエンスと生命医科学研究のフロ
+ ンティア
+LOCATION:東京大学
+DESCRIPTION:開催時刻・会場の詳細は後日公開します。最新
+ 情報は開催案内をご確認ください。\nhttps://frontier-dlr.git
+ hub.io/Third.html
+URL:https://frontier-dlr.github.io/Third.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
