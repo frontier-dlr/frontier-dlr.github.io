@@ -11,6 +11,16 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = ('index.html', 'Third.html', 'past.html', 'committee.html', 'contact.html', 'first.html', 'Second.html')
 BASE = 'https://frontier-dlr.github.io/'
+ANALYTICS_TAG = '''
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FJZE4663BN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-FJZE4663BN');
+  </script>
+'''
 TRANSLATIONS = json.loads((ROOT / 'translations/en.json').read_text())
 JAPANESE = re.compile(r'[\u3040-\u30ff\u3400-\u9fff]')
 
@@ -102,6 +112,9 @@ def metadata(name, english):
 for name in PAGES:
     path = ROOT / name
     source = path.read_text()
+    # Keep one shared measurement tag on every page, including translations.
+    source = re.sub(r'\s*<!-- Google tag \(gtag.js\) -->\s*<script[^>]*></script>\s*<script>.*?</script>', '', source, flags=re.S)
+    source = source.replace('<meta charset="UTF-8">', '<meta charset="UTF-8">' + ANALYTICS_TAG, 1)
     source = re.sub(r'\s*<meta property="og:site_name"[^>]*>', '', source)
     source = re.sub(r'\s*<script type="application/ld\+json" id="site-identity">.*?</script>', '', source, flags=re.S)
     source = re.sub(r'\s*<link rel="canonical"[^>]*>', '', source)
