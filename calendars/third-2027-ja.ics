@@ -5,15 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:third-2027@frontier-dlr.rik-yosh.github.io
-DTSTAMP:20260911T000000Z
+DTSTAMP:20261215T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270317
 SUMMARY:第3回 データサイエンスと生命医科学研究のフロ
  ンティア
-LOCATION:東京大学
-DESCRIPTION:開催時刻・会場の詳細は後日公開します。最新
- 情報は開催案内をご確認ください。\nhttps://frontier-dlr.git
- hub.io/Third.html
+LOCATION:東京大学 本郷キャンパス 医学部附属病院 鉄門臨
+ 床講堂（南研究棟3階）、東京都文京区本郷7-3-1
+DESCRIPTION:3月15日(月) 10:30開始、3月16日(火) 15:55終了。最
+ 新情報は開催案内をご確認ください。\nhttps://frontier-dlr.
+ github.io/Third.html
 URL:https://frontier-dlr.github.io/Third.html
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -5,14 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:third-2027@frontier-dlr.rik-yosh.github.io
-DTSTAMP:20260911T000000Z
+DTSTAMP:20261215T000000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270317
 SUMMARY:3rd Symposium: Frontiers of Data Science and Life Science Research
-LOCATION:The University of Tokyo
-DESCRIPTION:Session times and venue details will be announced. Please check
-  the symposium page for updates.\nhttps://frontier-dlr.github.io/en/Third.
- html
+LOCATION:Tetsumon Clinical Auditorium (3rd Floor\, South Research Building)
+ \, The University of Tokyo Hospital\, Hongo Campus\, The University of Tok
+ yo\, 7-3-1 Hongo\, Bunkyo-ku\, Tokyo
+DESCRIPTION:Starts March 15 (Mon) at 10:30 and ends March 16 (Tue) at 15:55
+  (JST). Please check the symposium page for updates.\nhttps://frontier-dlr
+ .github.io/en/Third.html
 URL:https://frontier-dlr.github.io/en/Third.html
 TRANSP:TRANSPARENT
 END:VEVENT
