@@ -56,35 +56,20 @@
       <nav class="language-switch" aria-label="言語"><a href="Third.html" lang="ja" hreflang="ja" aria-current="true">日本語</a><span aria-hidden="true">/</span><a href="en/Third.html" lang="en" hreflang="en" data-language-link>English</a></nav>
     </header>
 
-    <!-- 第1回の背景画像を仮素材として使用 -->
-    <section id="mainimg" class="event-hero" aria-labelledby="event-title">
-      <img src="assets/images/1stDSS_bgimg.jpg" alt="" class="bg-image" fetchpriority="high">
-      <div class="event-hero-content">
-        <p class="event-kicker">第3回シンポジウム</p>
-        <h2 id="event-title">データサイエンスと<br>生命医科学研究のフロンティア</h2>
-        <p class="event-dates"><time datetime="2027-03-15">2027年3月15日(月)</time><span> — </span><time datetime="2027-03-16">16日(火)</time></p>
-        <p class="event-location">東京大学 <span>本郷キャンパス 鉄門臨床講堂</span></p>
-        <a class="event-action" href="#program">プログラムを見る</a>
-        <p class="event-status">プログラムを公開しました。参加登録は2027年1月上旬に開始予定です。</p>
-      </div>
-    </section>
+    <!-- メインイメージ（背景は第1回の画像を仮素材として使用） -->
+    <aside id="mainimg">
+      <img src="assets/images/1stDSS_bgimg.jpg" alt="背景" class="bg-image">
+      <img src="assets/images/3rdDSS_Title.svg" alt="第3回シンポジウム" class="title-overlay">
+    </aside>
 
     <div id="contents">
       <main>
-        <nav class="section-nav" aria-label="この開催のページ内メニュー"><ul><li><a href="#venue">会場</a></li><li><a href="#registration">参加案内</a></li><li><a href="#faq">FAQ</a></li><li><a href="#program">プログラム</a></li><li><a href="#speakers">講演者</a></li><li><a href="#banquet">意見交換会</a></li><li><a href="#contact">連絡先</a></li></ul></nav>
+        <nav class="section-nav" aria-label="この開催のページ内メニュー"><ul><li><a href="#venue">会場</a></li><li><a href="#program">プログラム</a></li><li><a href="#speakers">講演者</a></li><li><a href="#banquet">意見交換会</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">連絡先</a></li></ul></nav>
+        <!-- 開催概要 -->
         <section>
           <h2><span class="fade-in-text">3rd Symposium</span><span class="hosoku">第3回シンポジウム</span></h2>
-          <p>2027年3月15日(月) - 3月16日(火)に東京大学にて、第3回データサイエンスと生命医科学研究のフロンティアシンポジウムを開催いたします。</p>
-          <div class="event-info">
-            <div class="info-item">
-              <h3>日程</h3>
-              <p><time datetime="2027-03-15T10:30">2027年3月15日(月) 10:30</time> - <time datetime="2027-03-16T15:55">3月16日(火) 15:55</time></p>
-            </div>
-            <div class="info-item">
-              <h3>会場</h3>
-              <p>東京大学 本郷キャンパス<br>医学部附属病院 鉄門臨床講堂（南研究棟3階）</p>
-            </div>
-          </div>
+          <p>2027年3月15日(月) - 3月16日(火)に東京大学 医学部附属病院 鉄門臨床講堂にて、第3回データサイエンスと生命医科学研究のフロンティアシンポジウムを開催いたします。</p>
+          <p>プログラムを公開しました。参加登録は2027年1月上旬に開始予定です。</p>
           <div class="calendar-tools">
             <h3>カレンダーに追加</h3>
             <div class="participant-actions">
@@ -96,36 +81,23 @@
           </div>
         </section>
 
+        <!-- VENUE セクション -->
         <section id="venue" class="bg1">
           <h2><span class="fade-in-text">Venue</span><span class="hosoku">会場</span></h2>
           <h3>東京大学 本郷キャンパス 医学部附属病院 鉄門臨床講堂（南研究棟3階）</h3>
           <p>東京都文京区本郷7-3-1</p>
-        </section>
 
-        <section id="registration">
-          <h2><span class="fade-in-text">Participation</span><span class="hosoku">参加案内</span></h2>
-          <p>参加登録・要旨登録の方法と受付期間は、決まり次第お知らせします。</p>
-          <h3>参加登録</h3>
-          <p>2027年1月上旬に開始予定です。</p>
-          <h3>参加費</h3>
+          <h3 style="margin-top: 2rem;">参加費</h3>
           <p>無料（意見交換会は別途）</p>
+
+          <h3 style="margin-top: 2rem;">参加登録</h3>
+          <p>2027年1月上旬に開始予定です。</p>
           <div class="notification-request">
             <h3>参加登録開始の通知</h3>
             <p>参加登録開始の案内をご希望の方は、下記からメールでお知らせください。</p>
             <a class="participant-button" href="mailto:yoshimura.raiki21@gmail.com?subject=%E7%AC%AC3%E5%9B%9E%E3%82%B7%E3%83%B3%E3%83%9D%E3%82%B8%E3%82%A6%E3%83%A0%EF%BC%9A%E5%8F%82%E5%8A%A0%E7%99%BB%E9%8C%B2%E9%96%8B%E5%A7%8B%E3%81%AE%E9%80%9A%E7%9F%A5%E5%B8%8C%E6%9C%9B&amp;body=%E7%AC%AC3%E5%9B%9E%E3%82%B7%E3%83%B3%E3%83%9D%E3%82%B8%E3%82%A6%E3%83%A0%E3%81%AE%E5%8F%82%E5%8A%A0%E7%99%BB%E9%8C%B2%E3%81%8C%E5%A7%8B%E3%81%BE%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E3%82%89%E3%80%81%E3%81%93%E3%81%AE%E3%83%A1%E3%83%BC%E3%83%AB%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%E3%81%B8%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82">メールで通知を希望する</a>
             <p class="participant-note">メールアプリが開きます。本文を確認して送信してください。</p>
             <p class="participant-note">メールアプリが開かない場合：<a href="mailto:yoshimura.raiki21@gmail.com">yoshimura.raiki21@gmail.com</a></p>
-          </div>
-        </section>
-
-        <section id="faq" class="bg1">
-          <h2><span class="fade-in-text">FAQ</span><span class="hosoku">よくあるご質問</span></h2>
-          <div class="event-faq">
-            <details><summary>参加費はいくらですか？</summary><p>無料です（意見交換会は有料です）。</p></details>
-            <details><summary>学生も参加できますか？</summary><p>参加できます。</p></details>
-            <details><summary>オンライン配信はありますか？</summary><p>ありません（対面のみの開催です）。</p></details>
-            <details><summary>一般発表・ポスター発表の募集はありますか？</summary><p lang="en">Coming soon...</p></details>
-            <details><summary>参加登録はいつ始まりますか？</summary><p>2027年1月上旬に開始予定です。</p></details>
           </div>
         </section>
 
@@ -351,29 +323,50 @@
         <section id="banquet" class="bg1">
           <h2><span class="fade-in-text">Banquet</span><span class="hosoku">意見交換会</span></h2>
           <p>1日目の講演終了後、意見交換会を開催します。</p>
-          <div class="event-info">
-            <div class="info-item">
-              <h3>日時</h3>
-              <p>2027年3月15日(月) 18:00~</p>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin: 2rem 0;">
+            <!-- 左側: 日時と参加費 -->
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+              <div class="info-item">
+                <h3>日時</h3>
+                <p>2027年3月15日(月) 18:00~</p>
+              </div>
+
+              <div class="info-item">
+                <h3>参加費</h3>
+                <p>一般 7,000円 ／ 学生 5,000円</p>
+                <p>当日、現地でお支払いください。</p>
+              </div>
             </div>
-            <div class="info-item">
-              <h3>会場</h3>
-              <p>カポペリカーノ（東京大学 医学部教育研究棟）</p>
-            </div>
-            <div class="info-item">
-              <h3>会費</h3>
-              <p>一般 7,000円 ／ 学生 5,000円</p>
-              <p>当日、現地でお支払いください。</p>
-            </div>
-            <div class="info-item">
-              <h3>お申し込み</h3>
-              <p>参加登録の際に、あわせてお申し込みください。</p>
-              <p>申込締切：2027年2月26日(金)</p>
+
+            <!-- 右側: 会場とお申し込み -->
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+              <div class="info-item">
+                <h3>会場</h3>
+                <p>カポペリカーノ（東京大学 医学部教育研究棟）</p>
+              </div>
+
+              <div class="info-item">
+                <h3>お申し込み</h3>
+                <p>参加登録の際に、あわせてお申し込みください。</p>
+                <p>申込締切：2027年2月26日(金)</p>
+              </div>
             </div>
           </div>
         </section>
 
-        <section id="contact">
+        <section id="faq">
+          <h2><span class="fade-in-text">FAQ</span><span class="hosoku">よくあるご質問</span></h2>
+          <div class="event-faq">
+            <details><summary>参加費はいくらですか？</summary><p>無料です（意見交換会は有料です）。</p></details>
+            <details><summary>学生も参加できますか？</summary><p>参加できます。</p></details>
+            <details><summary>オンライン配信はありますか？</summary><p>ありません（対面のみの開催です）。</p></details>
+            <details><summary>一般発表・ポスター発表の募集はありますか？</summary><p>一般演題・ポスター発表の募集はありません。</p></details>
+            <details><summary>参加登録はいつ始まりますか？</summary><p>2027年1月上旬に開始予定です。</p></details>
+          </div>
+        </section>
+
+        <section id="contact" class="bg1">
           <h2><span class="fade-in-text">Contact</span><span class="hosoku">お問い合わせ</span></h2>
           <p>第3回シンポジウムに関するご質問・ご相談は、以下までお問い合わせください。</p>
           <div class="contact-box">
@@ -386,7 +379,7 @@
           </p>
         </section>
 
-        <section class="bg1">
+        <section>
           <h2><span class="fade-in-text">Sponsors</span><span class="hosoku">共催</span></h2>
           <div class="sponsor-list">
             <div class="sponsor-item up">
